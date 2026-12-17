@@ -1,0 +1,204 @@
+- generic [active] [ref=f3e1]:
+  - navigation [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - button "€ " [ref=f3e7] [cursor=pointer]:
+        - strong [ref=f3e8]: €
+        - generic [ref=f3e9]: 
+      - list [ref=f3e11]:
+        - listitem [ref=f3e12]:
+          - link "" [ref=f3e13] [cursor=pointer]:
+            - /url: https://tutorialsninja.com/demo/index.php?route=information/contact
+        - listitem [ref=f3e15]:
+          - link "" [ref=f3e16] [cursor=pointer]:
+            - /url: https://tutorialsninja.com/demo/index.php?route=account/account
+        - listitem [ref=f3e19]:
+          - link "" [ref=f3e20] [cursor=pointer]:
+            - /url: https://tutorialsninja.com/demo/index.php?route=account/wishlist
+        - listitem [ref=f3e22]:
+          - link "" [ref=f3e23] [cursor=pointer]:
+            - /url: https://tutorialsninja.com/demo/index.php?route=checkout/cart
+        - listitem [ref=f3e25]:
+          - link "" [ref=f3e26] [cursor=pointer]:
+            - /url: https://tutorialsninja.com/demo/index.php?route=checkout/checkout
+  - banner [ref=f3e28]:
+    - generic [ref=f3e30]:
+      - heading [level=1] [ref=f3e33]:
+        - link "Qafox.com" [ref=f3e34] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=common/home
+      - generic [ref=f3e36]:
+        - textbox "Search" [ref=f3e37]
+        - button "" [ref=f3e39] [cursor=pointer]
+      - button " 0 item(s) - 0.00€" [ref=f3e43] [cursor=pointer]:
+        - generic [ref=f3e44]: 
+        - text: 0 item(s) - 0.00€
+  - navigation [ref=f3e46]:
+    - generic: 
+    - list [ref=f3e48]:
+      - listitem [ref=f3e49]:
+        - link "Desktops" [ref=f3e50] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=20
+      - listitem [ref=f3e51]:
+        - link "Laptops & Notebooks" [ref=f3e52] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=18
+      - listitem [ref=f3e53]:
+        - link "Components" [ref=f3e54] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=25
+      - listitem [ref=f3e55]:
+        - link "Tablets" [ref=f3e56] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=57
+      - listitem [ref=f3e57]:
+        - link "Software" [ref=f3e58] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=17
+      - listitem [ref=f3e59]:
+        - link "Phones & PDAs" [ref=f3e60] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=24
+      - listitem [ref=f3e61]:
+        - link "Cameras" [ref=f3e62] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+      - listitem [ref=f3e63]:
+        - link "MP3 Players" [ref=f3e64] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=34
+  - generic [ref=f3e65]:
+    - list [ref=f3e66]:
+      - listitem [ref=f3e67]:
+        - link "" [ref=f3e68] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=common/home
+      - listitem [ref=f3e70]:
+        - link "Cameras" [ref=f3e71] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/category&path=33
+      - listitem [ref=f3e72]:
+        - link "Canon EOS 5D" [ref=f3e73] [cursor=pointer]:
+          - /url: https://tutorialsninja.com/demo/index.php?route=product/product&path=33&product_id=30
+    - generic [ref=f3e76]:
+      - generic [ref=f3e77]:
+        - list [ref=f3e78]:
+          - listitem [ref=f3e79]:
+            - link [ref=f3e80] [cursor=pointer]:
+              - /url: https://tutorialsninja.com/demo/image/cache/catalog/demo/canon_eos_5d_1-500x500.jpg
+              - img "Canon EOS 5D" [ref=f3e81]
+          - listitem [ref=f3e82]:
+            - link [ref=f3e83] [cursor=pointer]:
+              - /url: https://tutorialsninja.com/demo/image/cache/catalog/demo/canon_eos_5d_2-500x500.jpg
+              - img "Canon EOS 5D" [ref=f3e84]
+          - listitem [ref=f3e85]:
+            - link [ref=f3e86] [cursor=pointer]:
+              - /url: https://tutorialsninja.com/demo/image/cache/catalog/demo/canon_eos_5d_3-500x500.jpg
+              - img "Canon EOS 5D" [ref=f3e87]
+        - list [ref=f3e88]:
+          - listitem [ref=f3e89]:
+            - link "Description" [ref=f3e90]:
+              - /url: "#tab-description"
+          - listitem [ref=f3e91]:
+            - link "Reviews (0)" [ref=f3e92] [cursor=pointer]:
+              - /url: "#tab-review"
+        - generic [ref=f3e93]:
+          - paragraph [ref=f3e95]: Canon's press material for the EOS 5D states that it 'defines (a) new D-SLR category', while we're not typically too concerned with marketing talk this particular statement is clearly pretty accurate. The EOS 5D is unlike any previous digital SLR in that it combines a full-frame (35 mm sized) high resolution sensor (12.8 megapixels) with a relatively compact body (slightly larger than the EOS 20D, although in your hand it feels noticeably 'chunkier'). The EOS 5D is aimed to slot in between the EOS 20D and the EOS-1D professional digital SLR's, an important difference when compared to the latter is that the EOS 5D doesn't have any environmental seals. While Canon don't specifically refer to the EOS 5D as a 'professional' digital SLR it will have obvious appeal to professionals who want a high quality digital SLR in a body lighter than the EOS-1D. It will also no doubt appeal to current EOS 20D owners (although lets hope they've not bought too many EF-S lenses...) äë
+          - text: "* * *"
+      - generic [ref=f3e96]:
+        - generic [ref=f3e97]:
+          - button "" [ref=f3e98] [cursor=pointer]
+          - button "" [ref=f3e100] [cursor=pointer]
+        - heading "Canon EOS 5D" [level=1] [ref=f3e102]
+        - list [ref=f3e103]:
+          - listitem [ref=f3e104]:
+            - text: "Brand:"
+            - link "Canon" [ref=f3e105] [cursor=pointer]:
+              - /url: https://tutorialsninja.com/demo/index.php?route=product/manufacturer/info&manufacturer_id=9
+          - listitem [ref=f3e106]: Product Code:Product 3
+          - listitem [ref=f3e107]: Reward Points:200
+          - listitem [ref=f3e108]: Availability:2-3 Days
+        - list [ref=f3e109]:
+          - listitem [ref=f3e110]: 95.72€
+          - listitem [ref=f3e111]:
+            - heading "76.89€" [level=2] [ref=f3e112]
+          - listitem [ref=f3e113]: Ex Tax:62.77€
+        - generic [ref=f3e114]:
+          - separator [ref=f3e115]
+          - heading "Available Options" [level=3] [ref=f3e116]
+          - generic [ref=f3e117]:
+            - generic [ref=f3e118]: "* Select"
+            - combobox "* Select" [ref=f3e119]:
+              - option "--- Please Select ---" [selected]
+          - generic [ref=f3e120]:
+            - generic [ref=f3e121]: Qty
+            - textbox "Qty" [ref=f3e122]: "1"
+            - button "Add to Cart" [ref=f3e123] [cursor=pointer]
+        - generic [ref=f3e124]:
+          - paragraph [ref=f3e125]:
+            - generic [ref=f3e126]: 
+            - generic [ref=f3e128]: 
+            - generic [ref=f3e130]: 
+            - generic [ref=f3e132]: 
+            - generic [ref=f3e134]: 
+            - link "0 reviews" [ref=f3e136] [cursor=pointer]:
+              - /url: ""
+            - text: /
+            - link "Write a review" [ref=f3e137] [cursor=pointer]:
+              - /url: ""
+          - separator [ref=f3e138]
+  - contentinfo [ref=f3e139]:
+    - generic [ref=f3e140]:
+      - generic [ref=f3e141]:
+        - generic [ref=f3e142]:
+          - heading "Information" [level=5] [ref=f3e143]
+          - list [ref=f3e144]:
+            - listitem [ref=f3e145]:
+              - link "About Us" [ref=f3e146] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=information/information&information_id=4
+            - listitem [ref=f3e147]:
+              - link "Delivery Information" [ref=f3e148] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=information/information&information_id=6
+            - listitem [ref=f3e149]:
+              - link "Privacy Policy" [ref=f3e150] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=information/information&information_id=3
+            - listitem [ref=f3e151]:
+              - link "Terms & Conditions" [ref=f3e152] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=information/information&information_id=5
+        - generic [ref=f3e153]:
+          - heading "Customer Service" [level=5] [ref=f3e154]
+          - list [ref=f3e155]:
+            - listitem [ref=f3e156]:
+              - link "Contact Us" [ref=f3e157] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=information/contact
+            - listitem [ref=f3e158]:
+              - link "Returns" [ref=f3e159] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=account/return/add
+            - listitem [ref=f3e160]:
+              - link "Site Map" [ref=f3e161] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=information/sitemap
+        - generic [ref=f3e162]:
+          - heading "Extras" [level=5] [ref=f3e163]
+          - list [ref=f3e164]:
+            - listitem [ref=f3e165]:
+              - link "Brands" [ref=f3e166] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=product/manufacturer
+            - listitem [ref=f3e167]:
+              - link "Gift Certificates" [ref=f3e168] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=account/voucher
+            - listitem [ref=f3e169]:
+              - link "Affiliate" [ref=f3e170] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=affiliate/login
+            - listitem [ref=f3e171]:
+              - link "Specials" [ref=f3e172] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=product/special
+        - generic [ref=f3e173]:
+          - heading "My Account" [level=5] [ref=f3e174]
+          - list [ref=f3e175]:
+            - listitem [ref=f3e176]:
+              - link "My Account" [ref=f3e177] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=account/account
+            - listitem [ref=f3e178]:
+              - link "Order History" [ref=f3e179] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=account/order
+            - listitem [ref=f3e180]:
+              - link "Wish List" [ref=f3e181] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=account/wishlist
+            - listitem [ref=f3e182]:
+              - link "Newsletter" [ref=f3e183] [cursor=pointer]:
+                - /url: https://tutorialsninja.com/demo/index.php?route=account/newsletter
+      - separator [ref=f3e184]
+      - paragraph [ref=f3e185]:
+        - text: Powered By
+        - link "OpenCart" [ref=f3e186] [cursor=pointer]:
+          - /url: http://www.opencart.com
+        - text: Qafox.com © 2026
